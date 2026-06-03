@@ -40,9 +40,7 @@ Implemented:
 - Balanced performance in MLR
 - Mild overfitting in Polynomial Regression
 
----
-
-## 📊 Model Evaluation Metrics
+## Model Evaluation Metrics
 The following metrics were used:
 
 - Mean Squared Error (MSE)
@@ -67,8 +65,3 @@ House prices depend on multiple factors such as:
 - Property age
 - Bedrooms & Bathrooms
 
-##  How to Run the Project
-
-### Step 1: Install Required Libraries
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn openpyxl
